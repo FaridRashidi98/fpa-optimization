@@ -1,0 +1,19 @@
+[project]
+name = "fpa-engineering-optimization"
+version = "1.0.0"
+description = "Constrained Flower Pollination Algorithm (FPA) applied to 2D mobile robot path planning and ASME pressure-vessel design."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
